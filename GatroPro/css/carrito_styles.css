@@ -1,0 +1,228 @@
+/*---------------------- variables y base ------------------------ */
+:root {
+    --bg: #eae7dc;
+    --text: #1B1B1B;
+    --text2: #f7f7f7;
+    --accent: #C0392B;
+    --blanco: #fff;
+    --gris: #6b6b6b;
+
+
+    --radius: 12px;
+}
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+main {
+    flex: 1;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: "Libertinus Serif", serif;
+    color: var(--text);
+    background-color: var(--bg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    margin-top: 1.5rem;
+    font-size: 5rem;
+}
+
+header .text-muted {
+    font-size: 2.5rem;
+}
+
+/* <<<<<<<<<<<<<<< fin de variables y base >>>>>>>>>>>>>>>>>>>>> */
+
+
+/*---------------------- barra de navegacion ------------------------ */
+.navbar .nav-item {
+    font-size: 2rem;
+    color: var(--text2);
+    margin: 2rem;
+}
+
+.navbar a {
+    color: var(--text2);
+}
+
+.navbar .nav-link {
+    padding: .5rem 1rem;
+    line-height: 1.25;
+    display: inline-block;
+}
+
+.navbar .navbar-brand {
+    color: red;
+    font-size: 3.2rem;
+}
+
+/* <<<<<<<<<<<<<<< fin de la barra de navegacion >>>>>>>>>>>>>>>>>>>>> */
+
+
+/*---------------------- tabla carrito ------------------------ */
+.table {
+    --bs-table-bg: var(--blanco);
+    border: 1px solid rgba(0, 0, 0, .1);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .04);
+}
+
+.table thead th {
+    background: var(--text2);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #333;
+    border-bottom: 1px solid rgba(0, 0, 0, .1);
+}
+
+.table tbody td {
+    font-size: 1.6rem;
+    vertical-align: middle;
+    background: var(--text2);
+}
+
+.table tbody tr+tr td {
+    border-top: 1px solid rgba(0, 0, 0, .1);
+}
+
+/* spinner de cantidad */
+.table input[type="number"] {
+    max-width: 100px;
+    text-align: center;
+    font-size: 1.5rem;
+    padding: .35rem .5rem;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, .2);
+    background: var(--blanco);
+}
+
+/* botón quitar */
+.table .btn-outline-danger {
+    border-radius: 8px;
+    padding: .35rem .75rem;
+    font-size: 1.4rem;
+}
+
+/* <<<<<<<<<<<<<<< fin de tabla carrito >>>>>>>>>>>>>>>>>>>>> */
+
+
+/*---------------------- resumen carrito ------------------------ */
+.card {
+    border: 1px solid rgba(0, 0, 0, .1);
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .05);
+}
+
+.card .form-label {
+    font-weight: 600;
+}
+
+.card .form-control,
+.card .input-group .form-control {
+    font-size: 1.5rem;
+    padding: .6rem .9rem;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, .2);
+    background: var(--blanco);
+}
+
+.input-group>.btn {
+    font-size: 1.4rem;
+    border-radius: 0 10px 10px 0;
+}
+
+/* Totales */
+#lblSubtotal,
+#lblDescuento,
+#lblTotal {
+    font-size: 1.7rem;
+}
+
+#lblTotal {
+    font-size: 2rem;
+}
+
+/* Botón confirmar */
+.btn-accent {
+    background: var(--accent);
+    color: var(--blanco);
+    border: none;
+    padding: 1rem 1.25rem;
+    font-size: 1.7rem;
+    border-radius: 12px;
+}
+
+.btn-accent:hover {
+    filter: brightness(.95);
+}
+
+.card .form-text {
+    font-size: 1.3rem;
+    color: var(--gris);
+}
+
+/* <<<<<<<<<<<<<<< fin de resumen carrito >>>>>>>>>>>>>>>>>>>>> */
+
+
+/*---------------------- responsive ------------------------ */
+@media (max-width: 992px) {
+    header h1.fw-bold {
+        font-size: 3.4rem;
+    }
+
+    .table input[type="number"] {
+        max-width: 90px;
+    }
+}
+
+@media (max-width: 576px) {
+    header h1.fw-bold {
+        font-size: 3rem;
+    }
+
+    .table thead th {
+        font-size: 1.4rem;
+    }
+
+    .table tbody td {
+        font-size: 1.5rem;
+    }
+
+    .btn-accent {
+        font-size: 1.6rem;
+    }
+}
+
+/* <<<<<<<<<<<<<<< fin responsive >>>>>>>>>>>>>>>>>>>>> */
+
+
+/*---------------------- footer ------------------------ */
+footer {
+    background: #111;
+    color: var(--text2);
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1.6rem 1rem;
+}
+
+/* <<<<<<<<<<<<<<< fin de footer >>>>>>>>>>>>>>>>>>>>> */

@@ -1,0 +1,106 @@
+:root {
+    --bg: #eae7dc;
+    --text: #1B1B1B;
+    --text2: #f7f7f7;
+    --accent: #C0392B;
+    --blanco: #fff;
+    --gris: #6b6b6b;
+
+
+    --radius: 12px;
+}
+
+
+*, *::before, *::after { 
+    box-sizing: inherit; 
+}
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+
+body {
+    font-size: 1.6rem;
+    font-family: "Libertinus Serif", serif;
+    color: var(--text);
+    background-color: var(--bg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+main {
+  flex: 1;
+  padding: 2rem 1rem;
+}
+
+/*---------------------- barra de navegacion ------------------------ */
+.navbar .nav-item {
+    font-size: 2rem;
+    color: var(--text2);
+    margin: 2rem;
+}
+
+.navbar a {
+    color: var(--text2);
+}
+
+.navbar .navbar-brand {
+    color: red;
+    font-size: 3.2rem;
+}
+
+/* <<<<<<<<<<<<<<< fin de la barra de navegacion >>>>>>>>>>>>>>>>>>>>> */
+
+
+.section-title {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.card {
+  background: var(--bg2, #fff);
+  border: 1px solid rgba(0,0,0,.06);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,.06);
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: var(--blanco);
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  padding: .8rem 1.2rem;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  font-weight: 600;
+  padding: .6rem 1.2rem;
+  border-radius: 10px;
+}
+
+
+/*---------------------- footer ------------------------ */
+footer {
+    background: #111;
+    color: var(--text2);
+    padding: 1rem;
+    padding-top: 2rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* <<<<<<<<<<<<<<< fin de footer >>>>>>>>>>>>>>>>>>>>> */

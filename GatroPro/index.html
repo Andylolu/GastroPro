@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Libertinus+Serif:ital,wght@0,400;
+        0,600;0,700;1,400;1,600;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Staatliches&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>GastroPro</title>
+</head>
+
+
+<body>
+
+    <!-- Barra de navegacion -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="#">GastroPro</a>
+
+            <!-- boton de menu -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="carrito.html">Carrito</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Fin de Barra de navegacion -->
+
+    <!-- Header -->
+    <header class="text-center my-4">
+        <h1 class="fw-bold">Menú del Restaurante</h1>
+        <p class="text-muted">Complaciendo tu paladar</p>
+    </header>
+    <!-- Fin Header -->
+
+    <main>
+        <!-- Seccion platillos -->
+        <section class="container my-4">
+
+            <!-- Pestañas de categorías -->
+            <ul class="nav nav-pills gap-2 justify-content-center mb-4" id="catTabs">
+                <li class="nav-item"><button class="nav-link active btn-sm" data-category="entradas">Entradas</button>
+                </li>
+                <li class="nav-item"><button class="nav-link btn-sm" data-category="fuertes">Fuertes</button></li>
+                <li class="nav-item"><button class="nav-link btn-sm" data-category="postres">Postres</button></li>
+                <li class="nav-item"><button class="nav-link btn-sm" data-category="bebidas">Bebidas</button></li>
+            </ul>
+
+            <!-- Grid 3 por fila en lap, 1 cel, 2 tablet -->
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4" id="gridPlatillos">
+
+                <!-- ENTRADAS -->
+                <div class="col dish" data-category="entradas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/entradas/ensaladaG.jpg"
+                            alt="Ensalada   Griega de Sandía">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Ensalada Griega de Sandía"</h5>
+                            <p class="card-text small text-muted">Sandía, pepino, cebolla morada, aceitunas, queso feta,
+                                tomate, perejil, menta.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$75</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="entradas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/entradas/bruschettas.jpg" alt="Bruschettas">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Bruschettas</h5>
+                            <p class="card-text small text-muted">Pan ciabatta, aguacate, tomate, jamon serrano,
+                                alpacas, pesto, berros, camarones cocidos, queso crema.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$130</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="entradas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/entradas/ESPARRAGOS.jpg"
+                            alt="Espárragos con tocino envueltos">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Espárragos con tocino envueltos</h5>
+                            <p class="card-text small text-muted">Esparragos, tocino, pimienta, limon.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$110</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="entradas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/entradas/Sopa.jpg" alt="Sopa de verduras">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Sopa de verduras</h5>
+                            <p class="card-text small text-muted">Cebolla, apio, zanahorias, papa, espinacas, cilantro.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$65</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="entradas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/entradas/brocoli.jpg" alt="Crema de brócoli">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Crema de bócoli</h5>
+                            <p class="card-text small text-muted">Cebolla, apio, brocoli, manzana verde, mantequilla,
+                                ajo.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$80</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FUERTES -->
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/lasaña.jpeg" alt="Lasaña vegetariana">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Lasaña vegetariana</h5>
+                            <p class="card-text small text-muted">Ajo, champiñones, tahini, cebolla, apio, tomate,
+                                zanahoria, berenjena, mozzarella, parmesano.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$190</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/pollo_calabaza.jpg"
+                            alt="Muslos de pollo con calabaza">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Muslos de pollo con calabaza</h5>
+                            <p class="card-text small text-muted">Miel de maple, ajo, canela, jugo de mandarina, ejotes,
+                                caslabaza de castilla.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$220</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/pollo_chipotle.jpg"
+                            alt="Pollo al chipotle con canela">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Pollo al chipotle con canela</h5>
+                            <p class="card-text small text-muted">Ajo, Tomate cherry,. miel, cilantro, cebolla, cilantro
+                                , canela, adobo de chile chipotle, almendras.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$250</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/ceviche.jpg" alt="Ceviche negro">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Ceviche negro</h5>
+                            <p class="card-text small text-muted">Chile de arbol, salsa de soya, salsa inglesa, chile
+                                guajillos, pescado blanco, limon, pepino, jalapeño, cebolla morada, mango, jitomate.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$200</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/rollos.jpg" alt="Rollos de pollo envueltos">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Rollos de pollo envueltos</h5>
+                            <p class="card-text small text-muted">Queso manchego, espinacas, tocino ahumado.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$115</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/fideos.jpg"
+                            alt="Fideos de arroz al cacahuate">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Fideos de arroz al cacahuate</h5>
+                            <p class="card-text small text-muted">Zanahorias, cilantro, ajo, brocoli, salsa de soya,
+                                mantequilla de cacahuate.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$150</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/carbonara.jpg"
+                            alt="Pasta carbonara con coliflor">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Pasta carbonara con coliflor</h5>
+                            <p class="card-text small text-muted">Flor de colifro, limon amarillo, tocino, huevos,
+                                paremsano, perejil.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$120</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="fuertes">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/fuertes/berenjena.jpg" alt="Berenjena Atolada">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Berenjena Atolada</h5>
+                            <p class="card-text small text-muted">Cebolla, tomate, laurel, perejil, vino tinto,
+                                berenjena, yuca.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$85</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- POSTRES -->
+                <div class="col dish" data-category="postres">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/postres/carlota.avif" alt="Carlota de limon">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Carlota de limon</h5>
+                            <p class="card-text small text-muted">Leche condensada, leche evaporada, jugo de limon,
+                                gallteas marias, menta.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$50</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="postres">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/postres/flan.avif" alt="Flan napolitano">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Flan napolitano</h5>
+                            <p class="card-text small text-muted">Leche condensada, leche evaporada, queso crema,
+                                huevos, vainilla.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$45</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="postres">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/postres/mango.avif" alt="Pay de mango">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Pay de mango</h5>
+                            <p class="card-text small text-muted">gallteas maria, mantequilla, leche condensada, mango ,
+                                grenetina.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$60</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="postres">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/postres/brownie.avif" alt="Brownie">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Brownie</h5>
+                            <p class="card-text small text-muted">Mantequilla, leche condensada, huevo, frambuesas,
+                                azucar, chocolate en polvo, chocolate amargo</p>.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$30</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="postres">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/postres/gelatina.avif" alt="Gelatina de mazapán">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Gelatina de mazapán</h5>
+                            <p class="card-text small text-muted">Leche condensada, leche evaporada, media crema,
+                                mazapan, grenetina, fresas.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$50</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BEBIDAS -->
+                <div class="col dish" data-category="bebidas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/bebidas/horchata.webp" alt="Horchata de avena">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Horchata de avena</h5>
+                            <p class="card-text small text-muted">Avena, vainilla, azuca, canela.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$60</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="bebidas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/bebidas/tamarindo.jpg" alt="Tamarindo">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Tamarindo</h5>
+                            <p class="card-text small text-muted">Tamarindo, azucar.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$50</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="bebidas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/bebidas/sandia.webp" alt="Sandia, pepino y limon">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Sandia, pepino y limón</h5>
+                            <p class="card-text small text-muted">Sandia, jugo de limon, pepino, jengibre, chile en
+                                polvo.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$70</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="bebidas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/bebidas/hierbabuena.webp"
+                            alt="hierbabuena con limon">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Hierbabuena con limón</h5>
+                            <p class="card-text small text-muted">Limon, hoja de hierbabuena, azucar.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$65</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="bebidas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/bebidas/alfalfa.webp" alt="Alfalfa con piña">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Alfalfa con piña</h5>
+                            <p class="card-text small text-muted">Alfalfa, piña, azucar.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$80</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col dish" data-category="bebidas">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img class="card-img-top dish-img" src="img/bebidas/jamaica.jpg" alt="Jamaica con guayaba">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Jamaica con guayaba</h5>
+                            <p class="card-text small text-muted">Flor de jamaica, canela, guayaba, azucar.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">$60</span>
+                                <button class="btn btn-sm btn-accent">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Fin Seccion platillos -->
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer footer-expand-lg footer-dark bg-dark ">
+        <p>&copy;2025 Todos los derechos reservados</p>
+    </footer>
+    <!-- Fin Footer -->
+
+
+    <!-- Archivos js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/filtros_categoria.js"></script>
+</body>
+
+</html>
